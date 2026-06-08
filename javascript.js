@@ -14,7 +14,7 @@ function update() {
   x += vxl;
   x += vxr;
   y += vy;
-  player.fillRect(x, y, 2, 2);
+  player.fillRect(x, y, 3, 3);
   requestAnimationFrame(update);
 }
 
